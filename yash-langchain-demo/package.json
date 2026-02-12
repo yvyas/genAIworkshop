@@ -1,0 +1,31 @@
+{
+  "name": "yash-langchain-demo",
+  "version": "0.1.0",
+  "bin": {
+    "yash-langchain-demo": "bin/yash-langchain-demo.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "cdk": "cdk"
+  },
+  "devDependencies": {
+    "@types/jest": "^30",
+    "@types/node": "^24.10.1",
+    "aws-cdk": "2.1105.0",
+    "esbuild": "^0.27.3",
+    "jest": "^30",
+    "ts-jest": "^29",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock": "^3.988.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.988.0",
+    "@langchain/community": "^1.1.15",
+    "@langchain/core": "^1.1.24",
+    "aws-cdk-lib": "^2.237.1",
+    "constructs": "^10.0.0"
+  }
+}
